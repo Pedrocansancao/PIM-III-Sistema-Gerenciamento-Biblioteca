@@ -1,0 +1,44 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Arquivos compilados
+bin/
+obj/
+Debug/
+Release/
+
+# Certificados e chaves privadas
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Arquivos compactados
+*.rar
+*.zip
+*.7z
+
+# Aplicativo compilado
+APP/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Versao antiga do projeto
+/PIM-3/
